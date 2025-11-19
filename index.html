@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng Ngày Nhà Giáo Việt Nam 20/11</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0, #ff0059);
+            color: #2e383b;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            animation: slideIn 2s ease-out;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #e17055;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+        p {
+            font-size: 1.3em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            animation: fadeIn 4s ease-in;
+        }
+        .flowers {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .flower {
+            font-size: 3em;
+            animation: bloom 2s ease-out infinite alternate;
+        }
+        .flower:nth-child(1) { animation-delay: 0s; }
+        .flower:nth-child(2) { animation-delay: 0.5s; }
+        .flower:nth-child(3) { animation-delay: 1s; }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff3300; }
+            to { text-shadow: 0 0 20px #ff3300, 0 0 30px #ff3300; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes bloom {
+            from { transform: scale(0.8); opacity: 0.7; }
+            to { transform: scale(1.2); opacity: 1; }
+        }
+        .footer {
+            font-size: 1em;
+            color: #636e72;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Chúc mừng Ngày Nhà Giáo Việt Nam 20/11!</h1>
+        <p>Nhân ngày 20/11, em xin gửi lời chúc đến thầy PT Hoàng Khánh Dương, cô Hannah Mai Khanh và toàn bộ Ban Chủ nhiệm CLB FCT Club. Cảm ơn thầy cô và anh chị BCN đã luôn đồng hành, hỗ trợ và tạo điều kiện để chúng em được học hỏi và tham gia nhiều hoạt động ý nghĩa. Nhờ sự hướng dẫn và tận tâm của mọi người, CLB luôn giữ được tinh thần đoàn kết và ngày càng phát triển. Em chúc thầy cô và BCN luôn mạnh khỏe, vui vẻ và có thật nhiều năng lượng để cùng CLB đi tiếp những chặng đường mới.</p>
+        <div class="flowers">
+            <div class="flower">🌸</div>
+            <div class="flower">🌺</div>
+            <div class="flower">🌻</div>
+        </div>
+        <div class="footer">Tặng thầy cô với tất cả tình cảm chân thành.</div>
+    </div>
+</body>
+</html>
